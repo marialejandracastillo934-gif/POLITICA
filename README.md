@@ -1,7 +1,7 @@
 # POLITICA
 PRIVACIDAD
 1. Política de Privacidad (Lista para publicar)
-Copia este texto y publícalo en una página web pública (como Google Sites, GitHub Pages o tu propio sitio) para pegar el enlace en Google Play Console. Recuerda reemplazar [tu-correo-de-soporte@ejemplo.com] por tu correo real de desarrollador.
+Copia este texto y publícalo en una página web pública (como Google Sites, GitHub Pages o tu propio sitio) para pegar el enlace en Google Play Console. Recuerda reemplazar [Marialejandracastillo934@gmail.com] por tu correo real de desarrollador.
 
 Política de Privacidad de Klippy
 
@@ -35,4 +35,4 @@ Si tienes preguntas o sugerencias sobre esta Política de Privacidad, puedes com
 
 Desarrollador: OSR App
 
-Correo electrónico: [tu-correo-de-soporte@ejemplo.com]
+Correo electrónico: [Marialejandracastillo934@gmail.com]
